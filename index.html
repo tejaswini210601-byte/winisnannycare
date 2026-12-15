@@ -272,6 +272,21 @@ h2 em{font-style:normal;color:#e77b67}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 
+
+/* Meet first section */
+.meet-first{background:linear-gradient(135deg,#fff5e9 0%,#ffeadf 100%);padding-top:80px;padding-bottom:80px}
+.meet-first-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.meet-first-copy h2{margin-bottom:18px}
+.meet-first-copy p{font-size:17px;line-height:1.85;color:var(--muted);margin-bottom:28px;max-width:460px}
+.meet-first-points{display:flex;flex-direction:column;gap:16px}
+.mf-point{display:flex;align-items:flex-start;gap:16px;background:#fff;padding:20px 22px;border-radius:18px;box-shadow:0 10px 25px #5c493510;transition:transform .3s}
+.mf-point:hover{transform:translateX(4px)}
+.mf-point span{font-size:28px;flex:none;width:48px;height:48px;border-radius:14px;background:#fff5e9;display:grid;place-items:center}
+.mf-point b{font:800 17px 'Nunito',sans-serif;display:block;color:var(--ink)}
+.mf-point small{display:block;font-size:14px;color:var(--muted);margin-top:4px;line-height:1.5}
+@media(max-width:850px){.meet-first-inner{grid-template-columns:1fr;gap:40px}}
+@media(max-width:680px){.meet-first{padding-top:60px;padding-bottom:60px}.meet-first-copy p{font-size:16px}.mf-point{padding:16px 18px;gap:12px}.mf-point span{width:42px;height:42px;font-size:24px}}
+
 /* Responsive */
 @media(max-width:850px){
   .desktop-nav{gap:17px}
@@ -347,6 +362,7 @@ h2 em{font-style:normal;color:#e77b67}
       <a href="#services">Care options</a>
       <a href="#day">A typical day</a>
       <a href="#pricing">Pricing</a>
+      <a href="#meet-first">Meet first</a>
       <a href="#faq">FAQs</a>
     </nav>
     <div class="lang-switch" role="group" aria-label="Language">
@@ -365,6 +381,7 @@ h2 em{font-style:normal;color:#e77b67}
   <a href="#services">Care options</a>
   <a href="#day">A typical day</a>
   <a href="#pricing">Pricing</a>
+  <a href="#meet-first">Meet first</a>
   <a href="#faq">FAQs</a>
   <a href="#contact" style="color:var(--coral-dark)">Enquire now →</a>
 </nav>
@@ -504,6 +521,22 @@ h2 em{font-style:normal;color:#e77b67}
           <h4>Tidy &amp; recap</h4>
           <p>Tidy up together, then a short note about meals, mood, and any lovely moments of the day.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section meet-first" id="meet-first">
+    <div class="wrap meet-first-inner reveal">
+      <div class="meet-first-copy">
+        <div class="section-kicker" id="mf-kicker">LET'S SAY HELLO FIRST</div>
+        <h2 id="mf-h2">Free <em>15-minute</em> hello.</h2>
+        <p id="mf-p">Choosing childcare is a big decision. Before any booking, let's hop on a free 15-minute WhatsApp or video call — you can ask anything, I can learn about your little one, and we see if it feels like a good fit. No pressure, no cost.</p>
+        <a class="button button-coral" id="mf-cta" href="https://wa.me/358415800803?text=Hi%20Wini!%20I%27d%20love%20to%20book%20a%20free%2015-minute%20introduction%20call.%20When%20are%20you%20free%3F" target="_blank" rel="noopener">Book a free intro call <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="meet-first-points">
+        <div class="mf-point"><span>👋</span><div><b id="mf-1h">A friendly chat</b><small id="mf-1p">No forms, no commitment — just a conversation.</small></div></div>
+        <div class="mf-point"><span>🎯</span><div><b id="mf-2h">Share what you need</b><small id="mf-2p">Routines, preferences, anything on your mind.</small></div></div>
+        <div class="mf-point"><span>💛</span><div><b id="mf-3h">See if we're a fit</b><small id="mf-3p">Only move forward if it feels right for your family.</small></div></div>
       </div>
     </div>
   </section>
@@ -793,6 +826,13 @@ const I18N = {
     'test.3.w':'Mum of two',
     'book.kicker':'YOUR FAMILY, YOUR ROUTINE','book.h2':'Need a few hours? <br /><em>Let’s make it easy.</em>',
     'book.p':'Share what you need and Wini will get back to you to discuss availability.','book.cta':'Make an enquiry →',
+    'mf.kicker':'LET\u2019S SAY HELLO FIRST','mf.h2':'Free <em>15-minute</em> hello.',
+    'mf.p':'Choosing childcare is a big decision. Before any booking, let\u2019s hop on a free 15-minute WhatsApp or video call — you can ask anything, I can learn about your little one, and we see if it feels like a good fit. No pressure, no cost.',
+    'mf.cta':'Book a free intro call →',
+    'mf.1h':'A friendly chat','mf.1p':'No forms, no commitment — just a conversation.',
+    'mf.2h':'Share what you need','mf.2p':'Routines, preferences, anything on your mind.',
+    'mf.3h':'See if we\u2019re a fit','mf.3p':'Only move forward if it feels right for your family.',
+    'nav.meet':'Meet first',
     'faq.kicker':'GOOD TO KNOW','faq.h2':'A few little <br /><em>answers.</em>','faq.p':'Have another question? Send a message — happy to help.','faq.link':'Ask Wini →',
     'faq.q1':'Which areas do you cover?','faq.a1':'I come to your home in Joensuu and nearby areas. Please include your address in your enquiry so availability and any travel can be confirmed.',
     'faq.q2':'Can I book for more than one hour?','faq.a2':'Yes. Tell us the date, start time, and number of hours you need. Longer bookings are arranged based on availability.',
@@ -872,6 +912,13 @@ const I18N = {
     'test.3.w':'Kahden lapsen äiti',
     'book.kicker':'SINUN PERHEESI, SINUN RYTMISI','book.h2':'Tarvitsetko muutaman tunnin? <br /><em>Tehdään siitä helppoa.</em>',
     'book.p':'Kerro mitä tarvitset, niin Wini palaa asiaan saatavuudesta.','book.cta':'Tee tiedustelu →',
+    'mf.kicker':'TAVATAAN ENSIN','mf.h2':'Ilmainen <em>15 minuutin</em> esittely.',
+    'mf.p':'Lastenhoitajan valinta on tärkeä päätös. Ennen varausta jutellaan 15 minuuttia ilmaiseksi WhatsAppissa tai videopuhelussa — voit kysyä mitä vain, minä opin lapsestasi, ja katsotaan sopiiko yhteistyö. Ei painetta eikä kuluja.',
+    'mf.cta':'Varaa ilmainen tutustumispuhelu →',
+    'mf.1h':'Ystävällinen juttutuokio','mf.1p':'Ei lomakkeita, ei sitoumuksia — pelkkä keskustelu.',
+    'mf.2h':'Kerro mitä tarvitset','mf.2p':'Rutiinit, toiveet, mikä ikinä mietityttää.',
+    'mf.3h':'Katsotaan, sovitaanko','mf.3p':'Jatketaan vain jos se tuntuu perheellesi oikealta.',
+    'nav.meet':'Tavataan ensin',
     'faq.kicker':'HYVÄ TIETÄÄ','faq.h2':'Muutama pieni <br /><em>vastaus.</em>','faq.p':'Lisäkysymyksiä? Lähetä viesti — autan mielelläni.','faq.link':'Kysy Winiltä →',
     'faq.q1':'Mitkä alueet katan?','faq.a1':'Tulen kotiinne Joensuun ja lähialueiden perheille. Mainitse osoitteesi tiedustelussasi, jotta saatavuus ja mahdollinen matka voidaan vahvistaa.',
     'faq.q2':'Voinko varata enemmän kuin tunnin?','faq.a2':'Kyllä. Kerro päivä, alkuaika ja tuntimäärä. Pidemmät varaukset sovitaan saatavuuden mukaan.',
@@ -902,6 +949,15 @@ const I18N_MAP = [
   ['.desktop-nav a[href="#services"]','nav.services','text'],
   ['.desktop-nav a[href="#day"]','nav.day','text'],
   ['.desktop-nav a[href="#pricing"]','nav.pricing','text'],
+  ['#mf-kicker','mf.kicker','text'],
+  ['#mf-h2','mf.h2','html'],
+  ['#mf-p','mf.p','text'],
+  ['#mf-cta','mf.cta','html'],
+  ['#mf-1h','mf.1h','text'],['#mf-1p','mf.1p','text'],
+  ['#mf-2h','mf.2h','text'],['#mf-2p','mf.2p','text'],
+  ['#mf-3h','mf.3h','text'],['#mf-3p','mf.3p','text'],
+  ['.desktop-nav a[href="#meet-first"]','nav.meet','text'],
+  ['#mobileMenu a[href="#meet-first"]','nav.meet','text'],
   ['.desktop-nav a[href="#faq"]','nav.faq','text'],
   ['.desktop-only[data-i18n="nav.cta"]','nav.cta','html'],
   ['#mobileMenu a[href="#about"]','nav.about','text'],
