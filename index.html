@@ -1258,20 +1258,20 @@ form.addEventListener('submit', e => {
   const perHour = rateFor(age) + sibs * 10;
   const total = perHour * hours;
   const lines = [
-    `Hi Wini! 👋 I'd like to book some childcare.`,
+    `Hi Wini! I'd like to book some childcare.`,
     ``,
-    `👩 Parent: ${d.get('parentName') || ''}`,
-    `👶 Child: ${d.get('childName') || ''} (${age} years)`,
-    `📞 Phone: ${d.get('phone') || ''}`,
-    `📅 Date: ${d.get('date') || ''}`,
-    `⏰ Start time: ${d.get('startTime') || ''}`,
-    `⏱️ Hours: ${hours}`,
-    sibs > 0 ? `👧 Siblings: ${sibs === 1 ? '2 children total' : '3+ children'}` : '',
-    `📍 Address: ${d.get('address') || ''}`,
+    `*Parent:* ${d.get('parentName') || ''}`,
+    `*Child:* ${d.get('childName') || ''} (${age} years)`,
+    `*Phone:* ${d.get('phone') || ''}`,
+    `*Date:* ${d.get('date') || ''}`,
+    `*Start time:* ${d.get('startTime') || ''}`,
+    `*Hours:* ${hours}`,
+    sibs > 0 ? `*Siblings:* ${sibs === 1 ? '2 children total' : '3+ children'}` : '',
+    `*Address:* ${d.get('address') || ''}`,
     ``,
-    `📝 Notes: ${d.get('message') || '—'}`,
+    `*Notes:* ${d.get('message') || '-'}`,
     ``,
-    `💰 Estimated total: €${total} (€${perHour}/h × ${hours}h)`,
+    `*Estimated total:* ${total} EUR (${perHour}/h x ${hours}h)`,
     ``,
     `Please let me know if this works. Thank you!`
   ].filter(Boolean).join('\n');
